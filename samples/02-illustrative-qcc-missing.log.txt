@@ -1,0 +1,4 @@
+# SAMPLE TYPE: ILLUSTRATIVE (invented for the detector demo, not a real build)
+cmake: configuring QNX 8.0 sample
+qcc: command not found
+gmake: *** [all] Error 127

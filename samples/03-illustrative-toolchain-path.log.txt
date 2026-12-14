@@ -1,0 +1,3 @@
+# SAMPLE TYPE: ILLUSTRATIVE (invented for the detector demo, not a real build)
+CMake Error: Could not find toolchain file: /example/qnx.toolchain.cmake
+-- Configuring incomplete, errors occurred!

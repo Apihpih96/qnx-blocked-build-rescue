@@ -1,0 +1,9 @@
+# SAMPLE TYPE: REAL ATTEMPT, SUMMARY-RECONSTRUCTED (not a verbatim raw log)
+# Source: recorded QNX Readiness Checker evidence for the Nov 2026 Ubuntu
+# Codespace attempt (host snapshot observed 2026-11-04). The original raw
+# Software Center output was not preserved; lines below restate the
+# recorded result in log-like form. Do not cite this as a verbatim capture.
+host: Ubuntu 24.04.5 x86_64 (GitHub Codespace, snapshot observed 2026-11-04)
+action: QNX Software Center sync QNX 8.0 repository
+result: server authorization required to sync the QNX 8.0 repository
+myQNX: perpetual non-commercial single-user SDP 8.0 license listed as deployed (observed 2026-11-04)
