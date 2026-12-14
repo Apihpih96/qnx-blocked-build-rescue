@@ -6,7 +6,7 @@
 
 **Tagline:** A truthful QNX 8.0 build preflight that diagnoses the setup failures that block first builds — starting with the Software Center authorization wall that blocked this entry.
 
-**Repo URL:** <PASTE_PUBLIC_REPO_URL_AFTER_PUBLISHING>
+**Repo URL:** https://github.com/Apihpih96/qnx-blocked-build-rescue
 **Demo video URL (under 3 min):** <PASTE_UNLISTED_YOUTUBE_URL>
 
 ## What it does
