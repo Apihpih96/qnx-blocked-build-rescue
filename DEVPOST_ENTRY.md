@@ -7,7 +7,7 @@
 **Tagline:** A truthful QNX 8.0 build preflight that diagnoses the setup failures that block first builds — starting with the Software Center authorization wall that blocked this entry.
 
 **Repo URL:** https://github.com/Apihpih96/qnx-blocked-build-rescue
-**Demo video URL (under 3 min):** <PASTE_UNLISTED_YOUTUBE_URL>
+**Demo video URL (under 3 min):** https://youtu.be/3_ufbv2SZXQ
 
 ## What it does
 QNX Blocked-Build Rescue is a host-side preflight for QNX 8.0 development:
